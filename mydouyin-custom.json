@@ -139,24 +139,34 @@
       "name": "APTv",
       "type": 0,
       "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
+    },
+    {
+      "name": "Suxuang 综合",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u"
+    },
+    {
+      "name": "中文频道 iptv-org",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u"
     }
   ],
   "parses": [
     {
-      "name": "闪电解析",
-      "url": "https://bfq.txnp.cn/excessive?url="
+      "url": "https://bfq.txnp.cn/excessive?url=",
+      "name": "闪电解析"
     },
     {
-      "name": "极速解析",
-      "url": "https://jx.2s0.cn/player/?url="
+      "url": "https://jx.2s0.cn/player/?url=",
+      "name": "极速解析"
     },
     {
-      "name": "JSON播放器",
-      "url": "https://jx.jsonplayer.com/player/?url="
+      "url": "https://jx.jsonplayer.com/player/?url=",
+      "name": "JSON播放器"
     },
     {
-      "name": "OK解析",
-      "url": "https://okjx.cc/?url="
+      "url": "https://okjx.cc/?url=",
+      "name": "OK解析"
     }
   ],
   "warningText": "来源为第三方公开采集站，仅作技术测试；请遵守当地法律法规与版权规定。"
