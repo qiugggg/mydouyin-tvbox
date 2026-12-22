@@ -139,6 +139,16 @@
       "name": "芒果直播",
       "type": 0,
       "url": "https://mgtv.ottiptv.cc/mglist.m3u"
+    },
+    {
+      "name": "Suxuang 综合",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u"
+    },
+    {
+      "name": "APTv",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/iptv.m3u"
     }
   ],
   "parses": [
