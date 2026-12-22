@@ -1,0 +1,163 @@
+{
+  "spider": "",
+  "sites": [
+    {
+      "key": "3136f06f60",
+      "name": "巨量资源",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "67683cb30d",
+      "name": "暴风资源",
+      "type": 1,
+      "api": "https://apibfzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "9aef0df8c8",
+      "name": "量子资源",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "0cd0e64a3e",
+      "name": "无尽资源",
+      "type": 1,
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "b881985f1c",
+      "name": "最大资源",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "6f75663274",
+      "name": "鸭鸭资源",
+      "type": 1,
+      "api": "https://cj.yayazy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "b3e4326c86",
+      "name": "金鹰资源",
+      "type": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "bfdb01f7c9",
+      "name": "速播资源",
+      "type": 1,
+      "api": "https://subocj.com/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "fa4c35d52e",
+      "name": "红牛资源",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "df4f69cee8",
+      "name": "豪华资源",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "2a81f3caf2",
+      "name": "极速资源",
+      "type": 1,
+      "api": "https://jszyapicj.com/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "283931209d",
+      "name": "非凡资源",
+      "type": 1,
+      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "447d29b8ad",
+      "name": "魔都资源",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    }
+  ],
+  "lives": [
+    {
+      "name": "超清直播 zbds",
+      "type": 0,
+      "url": "https://live.zbds.top/tv/iptv4.m3u"
+    },
+    {
+      "name": "央视官方 CNTV",
+      "type": 0,
+      "url": "https://peterhchina.github.io/iptv/CNTV-V4.m3u"
+    },
+    {
+      "name": "芒果直播",
+      "type": 0,
+      "url": "https://mgtv.ottiptv.cc/mglist.m3u"
+    },
+    {
+      "name": "APTv",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
+    }
+  ],
+  "parses": [
+    {
+      "name": "闪电解析",
+      "url": "https://bfq.txnp.cn/excessive?url="
+    },
+    {
+      "name": "极速解析",
+      "url": "https://jx.2s0.cn/player/?url="
+    },
+    {
+      "name": "JSON播放器",
+      "url": "https://jx.jsonplayer.com/player/?url="
+    },
+    {
+      "name": "OK解析",
+      "url": "https://okjx.cc/?url="
+    }
+  ],
+  "warningText": "来源为第三方公开采集站，仅作技术测试；请遵守当地法律法规与版权规定。"
+}
