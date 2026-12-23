@@ -146,9 +146,9 @@
       "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/iptv.m3u"
     },
     {
-      "name": "自动-TV",
+      "name": "Suxuang 综合",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/mlzlzj/TV@main/output/result.m3u"
+      "url": "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u"
     }
   ],
   "parses": [
