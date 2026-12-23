@@ -121,11 +121,6 @@
   ],
   "lives": [
     {
-      "name": "自动-TV",
-      "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/mlzlzj/TV@main/output/result.m3u"
-    },
-    {
       "name": "Suxuang 综合",
       "type": 0,
       "url": "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u"
@@ -149,24 +144,29 @@
       "name": "APTv",
       "type": 0,
       "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/iptv.m3u"
+    },
+    {
+      "name": "央视官方 CNTV",
+      "type": 0,
+      "url": "https://peterhchina.github.io/iptv/CNTV-V4.m3u"
     }
   ],
   "parses": [
     {
-      "url": "https://bfq.txnp.cn/excessive?url=",
-      "name": "闪电解析"
+      "name": "闪电解析",
+      "url": "https://bfq.txnp.cn/excessive?url="
     },
     {
-      "url": "https://jx.2s0.cn/player/?url=",
-      "name": "极速解析"
+      "name": "极速解析",
+      "url": "https://jx.2s0.cn/player/?url="
     },
     {
-      "url": "https://jx.jsonplayer.com/player/?url=",
-      "name": "JSON播放器"
+      "name": "JSON播放器",
+      "url": "https://jx.jsonplayer.com/player/?url="
     },
     {
-      "url": "https://okjx.cc/?url=",
-      "name": "OK解析"
+      "name": "OK解析",
+      "url": "https://okjx.cc/?url="
     }
   ],
   "warningText": "来源为第三方公开采集站，仅作技术测试；请遵守当地法律法规与版权规定。"
