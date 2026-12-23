@@ -121,14 +121,19 @@
   ],
   "lives": [
     {
+      "name": "自动-TV",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/mlzlzj/TV@main/output/result.m3u"
+    },
+    {
+      "name": "Suxuang 综合",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u"
+    },
+    {
       "name": "超清直播 zbds",
       "type": 0,
       "url": "https://live.zbds.top/tv/iptv4.m3u"
-    },
-    {
-      "name": "央视官方 CNTV",
-      "type": 0,
-      "url": "https://peterhchina.github.io/iptv/CNTV-V4.m3u"
     },
     {
       "name": "中文频道 iptv-org",
@@ -139,11 +144,6 @@
       "name": "芒果直播",
       "type": 0,
       "url": "https://mgtv.ottiptv.cc/mglist.m3u"
-    },
-    {
-      "name": "Suxuang 综合",
-      "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u"
     },
     {
       "name": "APTv",
