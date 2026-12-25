@@ -47,6 +47,15 @@
       "changeable": 0
     },
     {
+      "key": "b881985f1c",
+      "name": "最大资源",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
       "key": "6f75663274",
       "name": "鸭鸭资源",
       "type": 1,
@@ -108,15 +117,6 @@
       "searchable": 1,
       "filterable": 1,
       "changeable": 0
-    },
-    {
-      "key": "7fa4455476",
-      "name": "天涯资源",
-      "type": 1,
-      "api": "https://tyyszy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "filterable": 1,
-      "changeable": 0
     }
   ],
   "lives": [
@@ -153,20 +153,20 @@
   ],
   "parses": [
     {
-      "name": "闪电解析",
-      "url": "https://bfq.txnp.cn/excessive?url="
+      "url": "https://bfq.txnp.cn/excessive?url=",
+      "name": "闪电解析"
     },
     {
-      "name": "极速解析",
-      "url": "https://jx.2s0.cn/player/?url="
+      "url": "https://jx.2s0.cn/player/?url=",
+      "name": "极速解析"
     },
     {
-      "name": "JSON播放器",
-      "url": "https://jx.jsonplayer.com/player/?url="
+      "url": "https://jx.jsonplayer.com/player/?url=",
+      "name": "JSON播放器"
     },
     {
-      "name": "OK解析",
-      "url": "https://okjx.cc/?url="
+      "url": "https://okjx.cc/?url=",
+      "name": "OK解析"
     }
   ],
   "warningText": "来源为第三方公开采集站，仅作技术测试；请遵守当地法律法规与版权规定。"
